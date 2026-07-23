@@ -1,0 +1,20 @@
+{
+  "name": "html-to-node-project",
+  "version": "1.0.0",
+  "description": "3-page HTML/CSS project converted into Node.js + Express + EJS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["nodejs", "express", "ejs"],
+  "author": "Priya",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ejs": "^3.1.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

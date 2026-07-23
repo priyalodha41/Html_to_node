@@ -1,0 +1,30 @@
+<%- include('partials/header') %>
+
+<section class="hero">
+  <h1>Hi, I'm <%= siteData.siteName %> 👋</h1>
+  <p class="tagline"><%= siteData.tagline %></p>
+  <a href="/contact" class="btn">Get in Touch</a>
+</section>
+
+<section class="skills">
+  <h2>Skills</h2>
+  <ul class="skills-list">
+    <% siteData.skills.forEach(function(skill) { %>
+      <li><%= skill %></li>
+    <% }); %>
+  </ul>
+</section>
+
+<section class="projects-preview">
+  <h2>Featured Projects</h2>
+  <div class="card-grid">
+    <% siteData.projects.forEach(function(project) { %>
+      <div class="card">
+        <h3><%= project.title %></h3>
+        <p><%= project.desc %></p>
+      </div>
+    <% }); %>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

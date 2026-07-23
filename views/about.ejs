@@ -1,0 +1,32 @@
+<%- include('partials/header') %>
+
+<section class="page-section">
+  <h1>About Me</h1>
+  <p>
+    I'm a fresher / intern developer working towards full-stack and AI development roles.
+    My background is in the MERN stack, and I've been expanding into Python, web scraping,
+    Docker, and backend tools like Express and EJS.
+  </p>
+
+  <h2>What I've been learning</h2>
+  <ul class="about-list">
+    <% siteData.skills.forEach(function(skill) { %>
+      <li><%= skill %></li>
+    <% }); %>
+  </ul>
+
+  <h2>Why I converted this project to Node.js</h2>
+  <p>
+    The original version of this site was plain static HTML and CSS — three separate
+    pages with repeated header/footer code and no way to actually process form data.
+    This Node.js + Express + EJS version:
+  </p>
+  <ul class="about-list">
+    <li>Shares one header/footer partial across all pages (no copy-pasted markup)</li>
+    <li>Renders page content dynamically from JavaScript data</li>
+    <li>Can actually receive and process the Contact form submission on the server</li>
+    <li>Is structured the way real production Node apps are organized</li>
+  </ul>
+</section>
+
+<%- include('partials/footer') %>
